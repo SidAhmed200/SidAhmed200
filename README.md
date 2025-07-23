@@ -40,7 +40,7 @@ Training a BERT model to answer legal questions in Arabic, using custom datasets
 
 🌍 Portfolio: [Coming Soon]
 
-📩 Email: [mekirimamo@gmail.com]
+📩 Email: [mekiri.sidahmd@gmail.com]
 
 
 
