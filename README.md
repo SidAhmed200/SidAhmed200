@@ -38,7 +38,7 @@ Training a BERT model to answer legal questions in Arabic, using custom datasets
 📊 Databases: PostgreSQL, Firebase, MongoDB
 🔗 Tools & Platforms: Google Colab, Docker, Git, CI/CD
 
-🌍 Portfolio: [Coming Soon]
+🌍 Portfolio: [sidahmed-mekiri.vercel.app]
 
 📩 Email: [mekiri.sidahmd@gmail.com]
 
