@@ -14,26 +14,6 @@ presented at AIIA 2025.
 
 ---
 
-## 🚀 Featured projects
-
-| Project | What it shows | Stack |
-|---------|---------------|-------|
-
-| 🌾 [**agritech-equipment-service**](https://github.com/SidAhmed200/agritech-equipment-service) | My microservice in a team smart-farm platform: REST API, stateless JWT checks, RabbitMQ alerts, deployed on Render | Django REST · RabbitMQ · Docker |
-| ⚖️ **Hokoki (حقوقي)** *(private, startup)* | AI legal assistant: scraped Arabic legal corpus, fine-tuned Flan-T5 and GPT-2, RAG, web and mobile apps | Python · Hugging Face · Node.js · React · React Native · MongoDB |
-| 📚 [**biblionumerique**](https://github.com/SidAhmed200/biblionumerique) | Library manager with a web UI and REST API, permission-based access | Django · DRF |
-| 🏥 [**devops-lab-nodejs**](https://github.com/SidAhmed200/devops-lab-nodejs) | Team DevOps lab: feature branches, PR reviews, API tests, Postman | Node.js · Git flow |
-
-<details>
-<summary>More projects</summary>
-
-- [**python-ml-notebooks**](https://github.com/SidAhmed200/python-ml-notebooks): 99 notebooks, from NumPy and Pandas to ensemble models
-- [**academic-labs**](https://github.com/SidAhmed200/academic-labs): XML/DTD/XSLT catalogue, OCaml Peano naturals, ML labs
-- [**boutcamp-ia**](https://github.com/SidAhmed200/boutcamp-ia): ingredient-detection dataset (DevUp AI bootcamp)
-- [**paw-project**](https://github.com/SidAhmed200/paw-project) / [**MyDoc-Platform**](https://github.com/SidAhmed200/MyDoc-Platform): PHP web platforms (team projects)
-- [**react-portfolio-sidahmed**](https://github.com/SidAhmed200/react-portfolio-sidahmed): my portfolio website
-
-</details>
 
 ---
 
