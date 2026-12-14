@@ -18,8 +18,7 @@ presented at AIIA 2025.
 
 | Project | What it shows | Stack |
 |---------|---------------|-------|
-| ☁️ [**cloud-native-task-api**](https://github.com/SidAhmed200/cloud-native-task-api) | A production-style API: JWT and RBAC, 97% test coverage, CI/CD with a Trivy security gate, Kubernetes manifests, Terraform for AWS (ECS Fargate, RDS, Secrets Manager) | FastAPI · PostgreSQL · Docker · K8s · Terraform · GitHub Actions |
-| 🤖 [**docqa-rag**](https://github.com/SidAhmed200/docqa-rag) | Retrieval-augmented generation over your documents: BM25 written from scratch, Claude answers with citations, retrieval evaluation in CI | Python · FastAPI · Claude API |
+
 | 🌾 [**agritech-equipment-service**](https://github.com/SidAhmed200/agritech-equipment-service) | My microservice in a team smart-farm platform: REST API, stateless JWT checks, RabbitMQ alerts, deployed on Render | Django REST · RabbitMQ · Docker |
 | ⚖️ **Hokoki (حقوقي)** *(private, startup)* | AI legal assistant: scraped Arabic legal corpus, fine-tuned Flan-T5 and GPT-2, RAG, web and mobile apps | Python · Hugging Face · Node.js · React · React Native · MongoDB |
 | 📚 [**biblionumerique**](https://github.com/SidAhmed200/biblionumerique) | Library manager with a web UI and REST API, permission-based access | Django · DRF |
